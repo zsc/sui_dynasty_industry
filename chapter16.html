@@ -7,17 +7,48 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="header">
-        <div class="logo">隋朝百科全书</div>
-        <div class="nav">
-            <a href="index.html">回到主页</a>
-            <a href="#section1">雷电总论</a>
-            <a href="#section2">琥珀生电</a>
-            <a href="#section3">段氏蓄雷</a>
-        </div>
-    </div>
-    
-    <div class="container">
+    <div id="wrapper">
+        <header>
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter15.html">上一章</a></li>
+                        <li><a href="chapter16.html" class="current">雷电之学</a></li>
+                        <li><a href="chapter17.html">下一章</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#section1">雷电总论</a></li>
+                        <li><a href="#section2">琥珀生电之理</a></li>
+                        <li><a href="#section3">段氏蓄雷法</a></li>
+                        <li><a href="#section4">铜铁传雷术</a></li>
+                        <li><a href="#section5">磁石引雷说</a></li>
+                        <li><a href="#section6">舌簧感应器</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="content">
+                <article>
         <h1>雷电之学</h1>
         
         <div class="toc">
@@ -274,6 +305,40 @@
             <a href="index.html">返回主页</a>
             <a href="chapter17.html">下一章：司南磁石 →</a>
         </div>
+    </article>
+            </main>
+
+            <aside class="right-sidebar">
+                <div class="sidebar-section">
+                    <h3>相关条目</h3>
+                    <ul>
+                        <li><a href="chapter1.html">何氏远讯术总论</a></li>
+                        <li><a href="chapter3.html">段氏蓄雷瓶</a></li>
+                        <li><a href="chapter17.html">司南磁石</a></li>
+                        <li><a href="chapter18.html">百炼之术</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>更多章节</h3>
+                    <ul>
+                        <li><a href="#section7">雷火之性</a></li>
+                        <li><a href="#section8">制雷御雷法</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <p class="copyright">© 大业十三年 隋朝工部 版权所有</p>
+                <nav class="footer-nav">
+                    <a href="index.html">首页</a> | 
+                    <a href="#about">关于</a> | 
+                    <a href="#contact">联系</a> | 
+                    <a href="#site-map">站点地图</a>
+                </nav>
+            </div>
+        </footer>
     </div>
 </body>
 </html>

@@ -7,19 +7,48 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="wrapper">
         <header>
-            <h1>隋朝百科全书</h1>
-            <nav>
-                <a href="index.html">主页</a> | 
-                <a href="#概论">概论</a> | 
-                <a href="#铜料精炼">铜料精炼</a> | 
-                <a href="#抽丝之法">抽丝之法</a> | 
-                <a href="#锌料制备">锌料制备</a>
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
             </nav>
         </header>
 
-        <article>
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter17.html">上一章</a></li>
+                        <li><a href="chapter18.html" class="current">百炼之术</a></li>
+                        <li><a href="chapter19.html">下一章</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#概论">概论</a></li>
+                        <li><a href="#铜料精炼">铜料精炼</a></li>
+                        <li><a href="#抽丝之法">抽丝之法</a></li>
+                        <li><a href="#锌料制备">锌料制备</a></li>
+                        <li><a href="#铁料锻造">铁料锻造</a></li>
+                        <li><a href="#质量检验">质量检验</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="content">
+                <article>
             <h2>百炼之术</h2>
             
             <div class="info-box">

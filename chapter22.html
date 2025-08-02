@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-CN>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,17 +7,46 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="wrapper">
         <header>
-            <h1>隋朝百科全书</h1>
-            <nav>
-                <a href="index.html">返回主页</a> | 
-                <a href="chapter21.html">上一条目：营造法式</a> | 
-                下一条目：无
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
             </nav>
         </header>
 
-        <main>
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter21.html">上一章</a></li>
+                        <li><a href="chapter22.html" class="current">奇器制作</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#section1">奇器总述</a></li>
+                        <li><a href="#section2">司南磁雷器</a></li>
+                        <li><a href="#section3">雷声传音器</a></li>
+                        <li><a href="#section4">铜键传讯器</a></li>
+                        <li><a href="#section5">水轮雷机</a></li>
+                        <li><a href="#section6">跳火传讯器</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="content">
             <article>
                 <h2>奇器制作</h2>
                 
@@ -421,9 +450,37 @@
             </article>
         </main>
 
+            <aside class="right-sidebar">
+                <div class="sidebar-section">
+                    <h3>相关条目</h3>
+                    <ul>
+                        <li><a href="chapter1.html">何氏远讯术总论</a></li>
+                        <li><a href="chapter7.html">阎氏传力器</a></li>
+                        <li><a href="chapter8.html">杨氏鸣雷器</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>更多章节</h3>
+                    <ul>
+                        <li><a href="#section7">银锡触点术</a></li>
+                        <li><a href="#section8">竹号角扩音器</a></li>
+                        <li><a href="#section9">防雷护器</a></li>
+                        <li><a href="#section10">制作要诀总论</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
         <footer>
-            <p>隋朝工部编纂 • 大业十三年刊行</p>
-            <p>奉圣旨编修远讯术诸法，以利家国万民</p>
+            <div class="footer-content">
+                <p class="copyright">© 大业十三年 隋朝工部 版权所有</p>
+                <nav class="footer-nav">
+                    <a href="index.html">首页</a> | 
+                    <a href="#about">关于</a> | 
+                    <a href="#contact">联系</a> | 
+                    <a href="#site-map">站点地图</a>
+                </nav>
+            </div>
         </footer>
     </div>
 </body>

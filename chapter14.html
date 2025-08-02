@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,15 +7,48 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="wrapper">
         <header>
-            <h1>隋朝百科全书</h1>
-            <nav>
-                <a href="index.html">回到主页</a>
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
             </nav>
         </header>
 
-        <article>
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter13.html">上一章</a></li>
+                        <li><a href="chapter14.html" class="current">官吏编制</a></li>
+                        <li><a href="chapter15.html">下一章</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#section1">编制总则</a></li>
+                        <li><a href="#section2">官吏品阶</a></li>
+                        <li><a href="#section3">俸禄定制</a></li>
+                        <li><a href="#section4">驿站编制</a></li>
+                        <li><a href="#section5">工匠编制</a></li>
+                        <li><a href="#section6">特设机构</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="content">
+                <article>
             <h2>官吏编制</h2>
             
             <div class="intro">

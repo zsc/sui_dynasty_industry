@@ -3,24 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>宇文架空术 - 隋朝百科全书</title>
+    <title>宇文架空术 - 大隋百科全书</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="wrapper">
         <header>
-            <h1>隋朝百科全书</h1>
-            <nav>
-                <a href="index.html">主页</a> | 
-                <a href="chapter1.html">何氏远讯术</a> | 
-                <a href="chapter2.html">李氏点划法</a> | 
-                <a href="chapter3.html">段氏蓄雷瓶</a> | 
-                <strong>宇文架空术</strong>
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
             </nav>
         </header>
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter1.html">远讯术总论</a></li>
+                        <li><a href="chapter2.html">李氏点划法</a></li>
+                        <li><a href="chapter3.html">段氏蓄雷瓶</a></li>
+                        <li><a href="chapter4.html" class="current">宇文架空术</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#overview">总论</a></li>
+                        <li><a href="#principle">架空原理</a></li>
+                        <li><a href="#poles">立杆之法</a></li>
+                        <li><a href="#insulation">绝缘之道</a></li>
+                        <li><a href="#construction">架设工法</a></li>
+                        <li><a href="#maintenance">养护条例</a></li>
+                    </ul>
+                </div>
+            </aside>
 
-        <main>
-            <article>
+            <main class="content article-content">
+                <article>
                 <h1>宇文架空术</h1>
                 <div class="info-box">
                     <img src="telegraph-diagram.png" alt="架空线路示意图" class="float-right">
@@ -44,12 +72,15 @@
                     </table>
                 </div>
 
-                <h2>总论</h2>
+                <section id="overview">
+                    <h2>总论</h2>
                 <p>大业初年，工部尚书宇文述奉旨主持远讯线路铺设。初时试以地埋铜线，然地气湿重，雷气多有流失，讯号不能远传。宇文公乃悟天地之理，创架空之法，使铜线高悬于空，远离地气，遂使雷讯畅通无阻。</p>
                 
                 <p>宇文公尝言："地载万物，然亦吸纳雷气。欲使雷讯远传，须使其远离地面，如飞鸟翱翔，不为地气所累。"此言道破架空之要义。今两京通讯，皆赖此法，日传万言而不失一字。</p>
+                </section>
 
-                <h2>架空原理</h2>
+                <section id="principle">
+                    <h2>架空原理</h2>
                 <h3>远离地气之理</h3>
                 <p>凡雷气行于铜线，若线贴地而行，则地之湿气、铁质皆能吸纳雷力，使讯号渐弱。宇文公察知此理，乃令铜线高悬六丈，使其远离地面。如此则雷气专注于铜线之中，不为外物所扰。</p>
                 
@@ -64,8 +95,10 @@
                 <p>架空之线，虽经风吹日晒，然其讯号始终清晰。盖因空中无杂物干扰，雷气行进顺畅。且高处风大，能吹散水汽，使线身常保干燥。</p>
                 
                 <p>宇文公又制定巡视之法，令专人定期察看，遇有鸟巢、树枝缠绕，即刻清除。如此则线路常通，讯息不误。</p>
+                </section>
 
-                <h2>立杆之法</h2>
+                <section id="poles">
+                    <h2>立杆之法</h2>
                 <h3>选材标准</h3>
                 <p>凡立杆之材，须选老竹或松木。竹者，中空有节，质轻而韧，最宜山地。松者，纹理通直，抗腐力强，宜于平原。皆须径尺以上，长六丈有余。</p>
                 
@@ -80,8 +113,10 @@
                 <p>北地冬月，常有冰凌附线，重可数斤。南方夏秋，多有台风肆虐。宇文公乃创横担之法，于杆顶设一横木，长八尺，两端各悬铜线，使其左右分离，不相纠缠。</p>
                 
                 <p>又于风口要道，增设拉线固定，以三角之势分散风力。遇有冰雪之地，选用粗线，并于杆下备有长竿，供除冰之用。此等防护之法，皆出自宇文公之巧思。</p>
+                </section>
 
-                <h2>绝缘之道</h2>
+                <section id="insulation">
+                    <h2>绝缘之道</h2>
                 <h3>高岭土瓷帽制作</h3>
                 <p>铜线虽悬于空中，然须有物承托。若直接系于木杆，则雨天湿木能导雷气，讯号必失。宇文公遍访名窑，终得景德镇陶工献策，以高岭土烧制瓷帽，既坚且滑，雷气不能透过。</p>
                 
@@ -98,8 +133,10 @@
                 <p>雨水乃架空线之大敌。宇文公除瓷帽防雨外，又于每杆设避雷铜索，直通地下。遇有雷暴，天雷不击主线，而就铜索入地，保全讯路。</p>
                 
                 <p>又制雨天操作规程：凡雨天巡线，须着干燥麻衣，足踏木屐，手持长竿，不得直接触碰。如此则人员安全，线路亦不受损。</p>
+                </section>
 
-                <h2>架设工法</h2>
+                <section id="construction">
+                    <h2>架设工法</h2>
                 <h3>拉线张力计算</h3>
                 <p>铜线之重，每里约二十五斤。悬于空中，自有下垂之势。若拉得太紧，遇冷收缩必断；若太松，则风吹摇摆，易生故障。宇文公与算学博士共研，得出妙法。</p>
                 
@@ -114,8 +151,10 @@
                 <p>遇大河高山，不能立杆，须另设法。渡河之处，选两岸高地，立特高铁塔，以粗索牵引铜线横渡。山谷之间，亦用此法。惟须计算风力，加设稳索。</p>
                 
                 <p>若遇通航要道，须保留船只通过之高度。宇文公定制：大河主航道上方，铜线须高出水面十丈以上。如此则舟楫往来无碍，讯路亦通。</p>
+                </section>
 
-                <h2>养护条例</h2>
+                <section id="maintenance">
+                    <h2>养护条例</h2>
                 <h3>日常巡视之制</h3>
                 <p>线路既成，养护为要。宇文公立巡视之制：每三十里设一巡视段，配巡线夫二人。每日须巡视一次，察看线路有无损坏，瓷帽有无破裂，杆身有无倾斜。</p>
                 
@@ -130,6 +169,7 @@
                 <p>铜线用久必有锈蚀，瓷帽经年会有裂纹，木杆亦会朽烂。宇文公制定更换之法：铜线每十年换新，瓷帽见裂即换，木杆底部朽烂超过三寸即换。</p>
                 
                 <p>换件之时，须先架设临时旁路，保证讯路不断。旧铜可回炉重铸，旧瓷可碎后铺路，旧木可为薪柴。如此物尽其用，不致浪费。</p>
+                </section>
 
                 <div class="see-also">
                     <h3>另请参阅</h3>
@@ -149,11 +189,45 @@
                         <li>《两京通讯纪要》，门下省存档</li>
                     </ol>
                 </div>
-            </article>
-        </main>
+                </article>
+            </main>
+
+            <aside class="right-sidebar">
+                <div class="sidebar-box">
+                    <h3>相关条目</h3>
+                    <ul>
+                        <li><a href="chapter1.html">何氏远讯术总论</a></li>
+                        <li><a href="chapter3.html">段氏蓄雷瓶</a></li>
+                        <li><a href="chapter6.html">陶氏绝雷瓷</a></li>
+                        <li><a href="chapter9.html">两京通讯线</a></li>
+                        <li><a href="chapter11.html">养护条例</a></li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-box">
+                    <h3>参考文献</h3>
+                    <ul>
+                        <li>《宇文公远讯线路架设法》</li>
+                        <li>《大业营造录·架空篇》</li>
+                        <li>《两京通讯纪要》</li>
+                        <li>《工部架设条例》</li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-box">
+                    <h3>快速导航</h3>
+                    <ul>
+                        <li><a href="#principle">架空原理</a></li>
+                        <li><a href="#construction">架设工法</a></li>
+                        <li><a href="#maintenance">养护条例</a></li>
+                        <li><a href="index.html">返回主页</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
 
         <footer>
-            <p>隋朝百科全书 &copy; 大业年间</p>
+            <p>大隋工部 · 开皇年间编纂 · <a href="#privacy">隐私策略</a> · <a href="#terms">使用条款</a></p>
         </footer>
     </div>
 </body>

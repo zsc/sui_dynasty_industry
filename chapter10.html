@@ -7,16 +7,48 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="wrapper">
         <header>
-            <h1>隋朝百科全书</h1>
-            <nav>
-                <a href="index.html">返回主页</a>
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
             </nav>
         </header>
 
-        <main class="content">
-            <article>
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter9.html">上一章</a></li>
+                        <li><a href="chapter10.html" class="current">驿传新制</a></li>
+                        <li><a href="chapter11.html">下一章</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#intro">引言</a></li>
+                        <li><a href="#organization">官制编排</a></li>
+                        <li><a href="#operations">站务运作</a></li>
+                        <li><a href="#protocols">传讯法度</a></li>
+                        <li><a href="#personnel">人才选拔</a></li>
+                        <li><a href="#integration">与旧驿并行</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="content">
+                <article>
                 <h1>驿传新制</h1>
                 
                 <section class="intro-box">

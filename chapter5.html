@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +7,48 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="wrapper">
         <header>
-            <h1 class="main-title">隋朝百科全书</h1>
-            <nav>
-                <a href="index.html">主页</a> |
-                <a href="#history">缘起</a> |
-                <a href="#technique">工法</a> |
-                <a href="#applications">用途</a>
+            <div class="header-content">
+                <h1>大隋百科全书</h1>
+                <div class="subtitle">隋朝工部典籍</div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="#recent">近期条目</a></li>
+                    <li><a href="#featured">精选条目</a></li>
+                    <li><a href="#about">关于本典</a></li>
+                </ul>
             </nav>
         </header>
 
-        <article>
+        <div class="main-container">
+            <aside class="left-sidebar">
+                <div class="sidebar-section">
+                    <h3>导航</h3>
+                    <ul>
+                        <li><a href="index.html">主页</a></li>
+                        <li><a href="chapter4.html">上一章</a></li>
+                        <li><a href="chapter5.html" class="current">抽铜成丝术</a></li>
+                        <li><a href="chapter6.html">下一章</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>本条目章节</h3>
+                    <ul>
+                        <li><a href="#history">缘起</a></li>
+                        <li><a href="#technique">工法</a></li>
+                        <li><a href="#tools">器具</a></li>
+                        <li><a href="#quality">品级</a></li>
+                        <li><a href="#applications">用途</a></li>
+                        <li><a href="#future">改进</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="content">
+                <article>
             <h1>抽铜成丝术</h1>
             
             <div class="info-box">
@@ -122,11 +152,38 @@
                 <p>工部诸匠亦在试制新法：有欲以钢模代钢板者，可使孔径更准；有欲改进润滑者，试以豆油代米粉；更有异人献策，欲以药水镀丝，使其永不生锈。凡此种种，皆有可期。</p>
             </section>
         </article>
+            </main>
+
+            <aside class="right-sidebar">
+                <div class="sidebar-section">
+                    <h3>相关条目</h3>
+                    <ul>
+                        <li><a href="chapter1.html">何氏远讯术总论</a></li>
+                        <li><a href="chapter7.html">阎氏传力器</a></li>
+                        <li><a href="chapter16.html">雷电之学</a></li>
+                        <li><a href="chapter18.html">百炼之术</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>快速导览</h3>
+                    <ul>
+                        <li><a href="#technique">拉丝工法</a></li>
+                        <li><a href="#quality">铜丝品级</a></li>
+                        <li><a href="#applications">实际应用</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
 
         <footer>
             <div class="footer-content">
-                <p><a href="index.html">返回主页</a> | <a href="chapter4.html">上一篇：宇文架空术</a> | <a href="chapter6.html">下一篇：陶氏绝雷瓷</a></p>
-                <p>大隋远讯司编撰 · 大业十年订正</p>
+                <p class="copyright">© 大业十三年 隋朝工部 版权所有</p>
+                <nav class="footer-nav">
+                    <a href="index.html">首页</a> | 
+                    <a href="#about">关于</a> | 
+                    <a href="#contact">联系</a> | 
+                    <a href="#site-map">站点地图</a>
+                </nav>
             </div>
         </footer>
     </div>
