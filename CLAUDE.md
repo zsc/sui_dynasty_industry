@@ -3,4 +3,5 @@
 # 项目说明
 
 ## 项目目标
-根据 telegraph.md 内容，生成一个 wikipedia 网站目录（界面仿 wikipedia），从 index.html 进去能在站内点击浏览，里面各条目来自 telegraph.md。口吻要是隋朝当时人的口吻（用半白话）。
+根据 telegraph.md 内容，生成一个架空历史的 wikipedia 网站目录（界面仿 wikipedia），从 index.html 进去能在站内点击浏览，里面各条目来自 telegraph.md。口吻要是隋朝当时人的口吻（用半白话）。
+在这个架空历史里，原来 OTL 地球的事件，由隋朝人物自己内生发现并冠名。注意古人称谓习惯，可能用书名或者官职名或者托古给给方法冠名为“XX术”、“XX法”
